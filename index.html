@@ -3,15 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rust Shop Bot</title>
-  <meta name="description" content="Rust Shop Bot: automatización personal de publicación de videos en TikTok." />
+  <title>ShopRustPublish – Tienda semanal de Rust en TikTok</title>
+  <meta name="description" content="ShopRustPublish genera cada semana un vídeo con la tienda de objetos de Rust y lo publica en TikTok a través de la API oficial de TikTok." />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:title" content="ShopRustPublish" />
+  <meta property="og:description" content="La tienda semanal de Rust, en vídeo y publicada automáticamente en TikTok." />
+  <meta property="og:image" content="assets/icon-512.jpg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="brand"><span class="icon">🤖</span> Rust Shop Bot</div>
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/icon-192.png" alt="Icono de ShopRustPublish" width="40" height="40" />
+      ShopRustPublish
+    </a>
     <nav class="main-nav">
       <a href="index.html" class="active">Inicio</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#faq">Preguntas</a>
       <a href="terminos.html">Términos</a>
       <a href="privacidad.html">Privacidad</a>
     </nav>
@@ -19,36 +31,116 @@
 
   <main>
     <section class="hero">
-      <h1>Rust Shop Bot</h1>
+      <img class="hero-logo" src="assets/icon-512.jpg" alt="Icono de ShopRustPublish: póster de la Tienda Semanal" width="220" height="220" />
+      <h1>ShopRustPublish</h1>
       <p class="subtitle">
-        Herramienta personal de automatización que genera y publica videos
-        automáticamente en la cuenta de TikTok de su operador.
+        La tienda semanal de Rust, en vídeo. Cada semana ShopRustPublish
+        recopila los objetos nuevos de la tienda del juego, genera un vídeo
+        corto con ellos y lo publica en TikTok mediante la
+        <strong>Content Posting API</strong> oficial de TikTok.
       </p>
-      <a class="btn" href="mailto:nochestalkers@gmail.com">Contactar</a>
+      <div class="hero-actions">
+        <a class="btn" href="#como-funciona">Ver cómo funciona</a>
+        <a class="btn btn-ghost" href="mailto:nochestalkers@gmail.com">Contactar</a>
+      </div>
     </section>
 
     <section class="features">
       <div class="card">
-        <h3>Automatización total</h3>
-        <p>Genera y publica videos sin intervención manual constante.</p>
+        <h3>Vídeo semanal automático</h3>
+        <p>Cuando la tienda de Rust se actualiza, se genera un vídeo vertical con los objetos, sus nombres y precios.</p>
       </div>
       <div class="card">
-        <h3>Uso personal</h3>
-        <p>Diseñado exclusivamente para la cuenta de TikTok de su propietario.</p>
+        <h3>Publicación con la API oficial</h3>
+        <p>El vídeo se envía a TikTok con la Content Posting API, después de que el titular de la cuenta lo autorice con Login Kit.</p>
       </div>
       <div class="card">
-        <h3>API oficial de TikTok</h3>
-        <p>Publica a través de la Content Posting API de TikTok, sin acceder a datos de terceros.</p>
+        <h3>Datos mínimos</h3>
+        <p>Solo se usa la información básica del perfil y el token de acceso necesarios para publicar. Nada más.</p>
       </div>
       <div class="card">
-        <h3>Control total</h3>
-        <p>El acceso puede revocarse en cualquier momento desde la configuración de la cuenta.</p>
+        <h3>Acceso revocable</h3>
+        <p>La autorización se puede retirar en cualquier momento desde los ajustes de TikTok o pidiéndolo por correo.</p>
       </div>
+    </section>
+
+    <section id="como-funciona" class="section">
+      <h2>Cómo funciona</h2>
+      <ol class="steps">
+        <li>
+          <strong>Conectar la cuenta de TikTok.</strong>
+          El titular de la cuenta pulsa «Continuar con TikTok» (Login Kit),
+          revisa los permisos que se solicitan y los acepta en la pantalla
+          oficial de TikTok.
+        </li>
+        <li>
+          <strong>Detectar la tienda nueva.</strong>
+          Cada semana, cuando se renueva la tienda de objetos de Rust,
+          ShopRustPublish obtiene la lista de objetos disponibles.
+        </li>
+        <li>
+          <strong>Generar el vídeo.</strong>
+          Se crea un vídeo vertical (9:16) que muestra los objetos de la
+          semana con su nombre y precio, junto a un título y una descripción.
+        </li>
+        <li>
+          <strong>Publicar en TikTok.</strong>
+          El vídeo se sube a la cuenta conectada a través de la Content
+          Posting API, con el título, la privacidad y las opciones de
+          interacción que se hayan elegido. Se muestra el resultado de la
+          publicación.
+        </li>
+      </ol>
+    </section>
+
+    <section id="tiktok" class="section">
+      <h2>Integración con TikTok</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Producto / permiso</th><th>Para qué se usa</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Login Kit</td><td>Que el titular de la cuenta autorice a ShopRustPublish a publicar en su nombre.</td></tr>
+            <tr><td><code>user.info.basic</code></td><td>Mostrar el nombre y la foto de la cuenta conectada, para confirmar en qué cuenta se publicará.</td></tr>
+            <tr><td><code>video.upload</code></td><td>Subir el vídeo semanal a la bandeja de borradores de TikTok cuando se elige esa opción.</td></tr>
+            <tr><td><code>video.publish</code></td><td>Publicar directamente el vídeo semanal en el perfil conectado (Direct Post).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">
+        ShopRustPublish no lee mensajes, seguidores ni vídeos de otras personas,
+        y no publica nada que no sea el vídeo de la tienda semanal.
+      </p>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Qué se publica exactamente?</summary>
+        <p>Un vídeo por semana con los objetos de la tienda de Rust de esa semana. No se publica ningún otro contenido.</p>
+      </details>
+      <details>
+        <summary>¿Qué datos de mi cuenta de TikTok se guardan?</summary>
+        <p>El identificador de la cuenta, el nombre visible, la foto de perfil y los tokens de acceso que TikTok entrega al autorizar. Los detalles están en la <a href="privacidad.html">Política de Privacidad</a>.</p>
+      </details>
+      <details>
+        <summary>¿Cómo desconecto mi cuenta?</summary>
+        <p>En la app de TikTok: Perfil &gt; Ajustes y privacidad &gt; Seguridad &gt; Apps y servicios. También puedes escribir a <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a> y se borrarán tus datos.</p>
+      </details>
+      <details>
+        <summary>¿Es un producto oficial de Rust o de TikTok?</summary>
+        <p>No. ShopRustPublish es un proyecto independiente y no está afiliado a Facepunch Studios ni a TikTok. Rust es una marca de Facepunch Studios.</p>
+      </details>
     </section>
   </main>
 
   <footer class="site-footer">
-    &copy; 2026 Rust Shop Bot &middot; Contacto: <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>
+    <img class="footer-logo" src="assets/favicon-48.png" alt="" width="24" height="24" />
+    &copy; 2026 ShopRustPublish &middot;
+    <a href="terminos.html">Términos de Servicio</a> &middot;
+    <a href="privacidad.html">Política de Privacidad</a> &middot;
+    <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>
   </footer>
 </body>
 </html>

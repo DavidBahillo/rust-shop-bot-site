@@ -1,15 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidad - Rust Shop Bot</title>
+  <title>Política de Privacidad – ShopRustPublish</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="brand"><span class="icon">🤖</span> Rust Shop Bot</div>
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/icon-192.png" alt="Icono de ShopRustPublish" width="40" height="40" />
+      ShopRustPublish
+    </a>
     <nav class="main-nav">
       <a href="index.html">Inicio</a>
       <a href="terminos.html">Términos</a>
@@ -18,29 +24,83 @@
   </header>
 
   <main>
-    <h1 class="page-title">Política de Privacidad</h1>
-    <p class="page-updated">Rust Shop Bot</p>
+    <div class="legal-header">
+      <img src="assets/icon-192.png" alt="Icono de ShopRustPublish" width="72" height="72" />
+      <div>
+        <h1 class="page-title">Política de Privacidad</h1>
+        <p class="page-updated">ShopRustPublish · Última actualización: 19 de diciembre de 2026</p>
+      </div>
+    </div>
 
     <div class="legal-content">
       <p>
-        Esta aplicación es una herramienta personal de automatización que
-        publica videos generados automáticamente en la cuenta de TikTok de su
-        propietario/operador.
+        Esta política explica qué datos trata ShopRustPublish («la aplicación»),
+        para qué los usa y cómo puedes pedir que se borren. ShopRustPublish
+        genera cada semana un vídeo con la tienda de objetos de Rust y lo
+        publica en una cuenta de TikTok que su titular ha autorizado
+        expresamente.
       </p>
+
+      <h2>1. Responsable</h2>
+      <p>
+        El responsable del tratamiento es el operador de ShopRustPublish.
+        Contacto: <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>.
+      </p>
+
+      <h2>2. Datos que tratamos</h2>
+      <p>Cuando un titular conecta su cuenta de TikTok mediante Login Kit, la aplicación recibe de TikTok:</p>
       <ul>
-        <li>No recopilamos, almacenamos ni compartimos datos de terceros.</li>
-        <li>
-          Solo se usa el token de acceso de la cuenta de TikTok del propio
-          operador para publicar videos en su nombre, a través de la API
-          oficial de TikTok (Content Posting API).
-        </li>
-        <li>No se accede a datos de otros usuarios de TikTok.</li>
-        <li>
-          El operador puede revocar el acceso en cualquier momento desde la
-          configuración de su cuenta de TikTok (Ajustes &gt; Seguridad &gt;
-          Aplicaciones conectadas).
-        </li>
+        <li>El identificador de la cuenta en la aplicación (<code>open_id</code>), el nombre visible y la foto de perfil (permiso <code>user.info.basic</code>).</li>
+        <li>El token de acceso y el token de actualización que TikTok emite para publicar en nombre de esa cuenta.</li>
+        <li>Los identificadores y el estado de las publicaciones que la aplicación crea (por ejemplo, si la subida terminó correctamente).</li>
       </ul>
+      <p>
+        La aplicación <strong>no</strong> accede a mensajes, seguidores,
+        comentarios, contactos ni a vídeos de otras personas, y no recopila
+        datos de usuarios que no hayan conectado su cuenta.
+      </p>
+
+      <h2>3. Para qué los usamos</h2>
+      <ul>
+        <li>Mostrar en qué cuenta se va a publicar antes de hacerlo.</li>
+        <li>Subir y publicar el vídeo semanal de la tienda de Rust a través de la Content Posting API de TikTok (permisos <code>video.upload</code> y <code>video.publish</code>).</li>
+        <li>Comprobar el resultado de cada publicación y detectar errores.</li>
+      </ul>
+      <p>No usamos los datos para publicidad, perfiles ni ninguna otra finalidad.</p>
+
+      <h2>4. Base legal</h2>
+      <p>
+        El consentimiento que el titular da en la pantalla de autorización de
+        TikTok. Puede retirarlo en cualquier momento (ver apartado 7).
+      </p>
+
+      <h2>5. Conservación y seguridad</h2>
+      <ul>
+        <li>Los tokens se guardan cifrados en el servidor de la aplicación y solo se usan para las funciones descritas.</li>
+        <li>Los datos se conservan mientras la cuenta siga conectada. Al desconectarla o pedir el borrado, se eliminan en un plazo máximo de 30 días.</li>
+        <li>Los vídeos publicados quedan en TikTok y se rigen por las condiciones de TikTok. El titular puede borrarlos desde la propia app de TikTok.</li>
+      </ul>
+
+      <h2>6. Con quién compartimos los datos</h2>
+      <p>
+        Con nadie, salvo con TikTok, que es necesario para publicar el vídeo.
+        No vendemos ni cedemos datos a terceros. El uso de TikTok se rige por
+        la <a href="https://www.tiktok.com/legal/privacy-policy" rel="noopener" target="_blank">Política de Privacidad de TikTok</a>.
+      </p>
+
+      <h2>7. Tus derechos y cómo desconectar la cuenta</h2>
+      <ul>
+        <li>Desconectar la aplicación: en TikTok, Perfil &gt; Ajustes y privacidad &gt; Seguridad &gt; Apps y servicios, y elimina ShopRustPublish.</li>
+        <li>Acceder a tus datos, rectificarlos o borrarlos: escribe a <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>. Responderemos en un plazo máximo de 30 días.</li>
+        <li>También puedes reclamar ante la autoridad de protección de datos (en España, la AEPD).</li>
+      </ul>
+
+      <h2>8. Menores</h2>
+      <p>La aplicación no está dirigida a menores de 18 años.</p>
+
+      <h2>9. Cambios</h2>
+      <p>Si esta política cambia, se actualizará la fecha de arriba y se publicará la nueva versión en esta página.</p>
+
       <p class="contact">
         Contacto: <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>
       </p>
@@ -48,7 +108,11 @@
   </main>
 
   <footer class="site-footer">
-    &copy; 2026 Rust Shop Bot &middot; Contacto: <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>
+    <img class="footer-logo" src="assets/favicon-48.png" alt="" width="24" height="24" />
+    &copy; 2026 ShopRustPublish &middot;
+    <a href="terminos.html">Términos de Servicio</a> &middot;
+    <a href="privacidad.html">Política de Privacidad</a> &middot;
+    <a href="mailto:nochestalkers@gmail.com">nochestalkers@gmail.com</a>
   </footer>
 </body>
 </html>
